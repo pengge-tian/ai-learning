@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 环境/IDE
+.venv/
+venv/
+.vscode/
+.idea/
+
+# 数据与模型权重（体积大，不进仓库）
+data/
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# 系统
+.DS_Store
+Thumbs.db
