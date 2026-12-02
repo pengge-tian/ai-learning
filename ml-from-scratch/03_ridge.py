@@ -88,7 +88,11 @@ def fit_ridge(X, y, lam):
 
     lam=0 时 P 全是 0，方程退化成 R1 的正规方程，必须先过这一关。
     """
-    raise NotImplementedError("先填 fit_ridge()")
+    Xb = add_bias(X)
+    P=np.diag([lam,lam,lam,lam,lam,lam,lam,lam,lam,0])
+    w=np.linalg.solve(Xb.T @ Xb + P,Xb.T @ y)
+    return w
+    
 
 
 # ============================================================
