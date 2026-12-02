@@ -104,6 +104,8 @@ def fit_gd(X, y, lr=0.5, epochs=2000, verbose=False):
         pred = Xb @ w
         grad = (2/n) * Xb.T @ (pred - y)
         w    = w - lr * grad
+        if verbose and epoch % 200 == 0:
+            print(f"  epoch {epoch:4d}  loss {np.mean((Xb @ w - y) ** 2):.6e}")
     return w
         
     
